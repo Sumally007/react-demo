@@ -128,14 +128,46 @@ import StyleCard from "./components/StyleCard";
 //   )
 // }
 
-const App = () => {
+// const App = () => {
+//   return (
+//     <section>
+//       <StyleCard />
+//       <ProfileCard />
+//       <IconComponent />
+//     </section >
+//   )
+// }
+
+import React from 'react'
+
+const Button = () => {
+  const handleClick = () => console.log(Math.round(Math.random() * 10))
+  return <button onClick={handleClick}>Click</button>
+}
+
+const Copy = () => {
+  const copyHandler = () => {
+    console.log("Stop stealing my content");
+  }
+
+  function moveHandler() {
+    alert("Mouse move event fired");
+    console.log("Mouse move event fired");
+  }
+
   return (
-    <section>
-      <StyleCard />
-      <ProfileCard />
-      <IconComponent />
-    </section >
+    <p onMouseMove={moveHandler} onCopy={copyHandler}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas minima facilis laudantium ea aliquid dolores. Tempora voluptates, soluta hic nisi blanditiis quae nemo sit, distinctio, iste sint enim delectus culpa?</p>
   )
 }
 
+
+
+const App = () => {
+  return (
+    <section>
+      <Button />
+      <Copy />
+    </section>
+  )
+}
 export default App;
