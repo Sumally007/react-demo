@@ -1,56 +1,112 @@
-import Card from "./components/Card";
-import Greet from "./components/Greet";
-import Person from "./components/Person";
-import Product from "./components/Product";
-import ProductInfo from "./components/ProductInfo";
-import ProductList from "./components/ProductList";
-import UserList from "./components/UserList";
+// import Card from "./components/Card";
+// import Greet from "./components/Greet";
+// import Person from "./components/Person";
+// import Product from "./components/Product";
+// import ProductInfo from "./components/ProductInfo";
+// import ProductList from "./components/ProductList";
+// import UserList from "./components/UserList";
+
+import Greeting from "./components/Greeting";
+import UserStatus from "./components/UserStatus";
+import Weather from "./components/Weather";
+
+// const ValidPassword = () => <h1>The password is valid</h1>
+
+// const InvalidPassword = () => <h1>The password is invalid</h1>
+
+// const Password = ({ isValid }) =>
+//   // if (isValid) {
+//   //   return <ValidPassword />
+//   // }
+//   // return <InvalidPassword />
+//   isValid ? <ValidPassword /> : <InvalidPassword />;
+
+// const App = () => {
+
+
+//   return (
+//     // {/* <Greet />
+//     //   <ProductInfo />
+//     //   <UserList /> */}
+//     //   {/* <ProductList /> */ }
+//     <div>
+//       <section>
+//         <Password isValid={true} />
+//       </section>
+//     </div>
+
+//       {/* <User
+//         img="https://avatars.githubusercontent.com/u/85052811?v=4"
+//         name="HuXn WebDev"
+//         age={22}
+//         isMarried={false}
+//         hobbies={["coding", "Reading", "Sleeping"]}
+//       /> */}
+//       {/* <Person name="HuXn" age={22} />
+//       <Product name="Iphone" price={30000} />
+//       <Card>
+//         <h1>Card 1</h1>
+//         <p>this is the first Card</p>
+//       </Card>
+//       <Card>
+//         <h1>Card 2</h1>
+//         <p>this is the second Card</p>
+//       </Card>
+//       <Card>
+//         <h1>Card 3</h1>
+//         <p>this is the third Card</p>
+//       </Card> */}
+
+
+
+//   )
+// }
+
+// // const User = ({ img, name, age, isMarried, hobbies }) => {
+// //   return (
+// //     <section>
+// //       <img src={img} alt={name} width={200} />
+// //       <h1>Name: {name}</h1>
+// //       <h2>Age: {age}</h2>
+// //       <h3>Is married: {isMarried}</h3>
+// //       <h4>Hobbies: {hobbies}</h4>
+// //     </section>
+// //   )
+// // }
+
+// export default App;
+
+// const Cart = () => {
+//   const items = ["wireless Earbuds", "Power Bank", "New SSD", "T-shart"];
+
+//   return (
+//     <div>
+//       <h1>Cart</h1>
+//       {items.length > 0 && <h2>You have {items.length} items in your Cart</h2>}
+
+//       <ul>
+//         <h4>Products</h4>
+
+//         {items.map((item) => (
+//           <li key={Math.random()}>{item}</li>
+//         ))}
+//       </ul>
+//     </div>
+//   )
+// }
+
 
 const App = () => {
-
-
   return (
-    // {/* <Greet />
-    //   <ProductInfo />
-    //   <UserList /> */}
-    //   {/* <ProductList /> */ }
     <div>
-
-      {/* <User
-        img="https://avatars.githubusercontent.com/u/85052811?v=4"
-        name="HuXn WebDev"
-        age={22}
-        isMarried={false}
-        hobbies={["coding", "Reading", "Sleeping"]}
-      /> */}
-      <Person name="HuXn" age={22} />
-      <Product name="Iphone" price={30000} />
-      <Card>
-        <h1>Card 1</h1>
-        <p>this is the first Card</p>
-      </Card>
-      <Card>
-        <h1>Card 2</h1>
-        <p>this is the second Card</p>
-      </Card>
-      <Card>
-        <h1>Card 3</h1>
-        <p>this is the third Card</p>
-      </Card>
+      {/* <Cart /> */}
+      <Weather temperature={2} />
+      <UserStatus
+        loggedIn={true}
+        isAdmin={false}
+      />
+      <Greeting timeOfDay="morning" />
     </div>
-
-  )
-}
-
-const User = ({ img, name, age, isMarried, hobbies }) => {
-  return (
-    <section>
-      <img src={img} alt={name} width={200} />
-      <h1>Name: {name}</h1>
-      <h2>Age: {age}</h2>
-      <h3>Is married: {isMarried}</h3>
-      <h4>Hobbies: {hobbies}</h4>
-    </section>
   )
 }
 
