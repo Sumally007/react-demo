@@ -6,9 +6,9 @@
 // import ProductList from "./components/ProductList";
 // import UserList from "./components/UserList";
 
-import Greeting from "./components/Greeting";
-import UserStatus from "./components/UserStatus";
-import Weather from "./components/Weather";
+// import Greeting from "./components/Greeting";
+// import UserStatus from "./components/UserStatus";
+// import Weather from "./components/Weather";
 
 // const ValidPassword = () => <h1>The password is valid</h1>
 
@@ -96,17 +96,30 @@ import Weather from "./components/Weather";
 // }
 
 
+// const App = () => {
+//   return (
+//     <div>
+//       {/* <Cart /> */}
+//       <Weather temperature={2} />
+//       <UserStatus
+//         loggedIn={true}
+//         isAdmin={false}
+//       />
+//       <Greeting timeOfDay="morning" />
+//     </div>
+//   )
+// }
+
+import React from 'react'
+
 const App = () => {
+  const styles = {
+    color: "white", backgroundColor: "teal", padding: "2rem"
+  };
   return (
-    <div>
-      {/* <Cart /> */}
-      <Weather temperature={2} />
-      <UserStatus
-        loggedIn={true}
-        isAdmin={false}
-      />
-      <Greeting timeOfDay="morning" />
-    </div>
+    <section>
+      <h1 style={styles}>Inline style</h1>
+    </section >
   )
 }
 
