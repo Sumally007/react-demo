@@ -6,9 +6,9 @@
 // import ProductList from "./components/ProductList";
 // import UserList from "./components/UserList";
 
-import IconComponent from "./components/IconComponent";
-import ProfileCard from "./components/ProfileCard";
-import StyleCard from "./components/StyleCard";
+// import IconComponent from "./components/IconComponent";
+// import ProfileCard from "./components/ProfileCard";
+// import StyleCard from "./components/StyleCard";
 
 // import Greeting from "./components/Greeting";
 // import UserStatus from "./components/UserStatus";
@@ -138,36 +138,72 @@ import StyleCard from "./components/StyleCard";
 //   )
 // }
 
-import React from 'react'
+// import React from 'react'
+import { useState } from "react";
 
-const Button = () => {
-  const handleClick = () => console.log(Math.round(Math.random() * 10))
-  return <button onClick={handleClick}>Click</button>
-}
+// const Button = () => {
+//   const handleClick = () => console.log(Math.round(Math.random() * 10))
+//   return <button onClick={handleClick}>Click</button>
+// }
 
-const Copy = () => {
-  const copyHandler = () => {
-    console.log("Stop stealing my content");
-  }
+// const Copy = () => {
+//   const copyHandler = () => {
+//     console.log("Stop stealing my content");
+//   }
 
-  function moveHandler() {
-    alert("Mouse move event fired");
-    console.log("Mouse move event fired");
-  }
+//   function moveHandler() {
+//     alert("Mouse move event fired");
+//     console.log("Mouse move event fired");
+//   }
 
-  return (
-    <p onMouseMove={moveHandler} onCopy={copyHandler}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas minima facilis laudantium ea aliquid dolores. Tempora voluptates, soluta hic nisi blanditiis quae nemo sit, distinctio, iste sint enim delectus culpa?</p>
-  )
-}
+//   return (
+//     <p onMouseMove={moveHandler} onCopy={copyHandler}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas minima facilis laudantium ea aliquid dolores. Tempora voluptates, soluta hic nisi blanditiis quae nemo sit, distinctio, iste sint enim delectus culpa?</p>
+//   )
+// }
 
 
+// const App = () => {
+//   return (
+//     <section>
+//       <Button />
+//       <Copy />
+//     </section>
+//   )
+// }
 
 const App = () => {
+  const [count, setCount] = useState(0);
+
+  const increment = () => setCount(count + 1);
+  const decrement = () => setCount(count - 1);
+
+  const [friends, setFriends] = useState(["Alex", "John"]);
+
+  const addOneFriend = () => setFriends([...friends, "Ismail"])
+  const removeFriend = () => setFriends([friends.filter((f) => f !== "John")])
+
+  const updateOneFriend = () => {
+    setFriends(friends.map((f) => f === "Alex" ? "Alex Smith" : f));
+  }
+
   return (
     <section>
-      <Button />
-      <Copy />
+      <h1>{count}</h1>
+      <button onClick={increment}>+</button>
+      <button onClick={decrement}>-</button>
+
+      {friends.map((f) => (
+        <ul key={Math.random()}>
+          <li >{f}</li>
+        </ul>
+
+      ))}
+
+      <button onClick={addOneFriend}>New Friend</button>
+      <button onClick={removeFriend}>Remove one Friend</button>
+      <button onClick={updateOneFriend}>Update one Friend</button>
     </section>
   )
 }
+
 export default App;
