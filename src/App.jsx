@@ -6,6 +6,10 @@
 // import ProductList from "./components/ProductList";
 // import UserList from "./components/UserList";
 
+import IconComponent from "./components/IconComponent";
+import ProfileCard from "./components/ProfileCard";
+import StyleCard from "./components/StyleCard";
+
 // import Greeting from "./components/Greeting";
 // import UserStatus from "./components/UserStatus";
 // import Weather from "./components/Weather";
@@ -110,13 +114,26 @@
 //   )
 // }
 
-import React from 'react';
-import "./index.css";
+// import { FaComputer } from "react-icons/fa6";
+// import { FaCartArrowDown } from "react-icons/fa";
+// import React from 'react';
+// import "./index.css";
+
+// const App = () => {
+//   return (
+//     <section>
+//       <FaCartArrowDown />
+//       <FaComputer />
+//     </section >
+//   )
+// }
 
 const App = () => {
   return (
     <section>
-      <h1>Separate File For styling</h1>
+      <StyleCard />
+      <ProfileCard />
+      <IconComponent />
     </section >
   )
 }
