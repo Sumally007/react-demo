@@ -171,39 +171,105 @@ import { useState } from "react";
 //   )
 // }
 
+// const App = () => {
+//   const [count, setCount] = useState(0);
+
+//   const increment = () => setCount(count + 1);
+//   const decrement = () => setCount(count - 1);
+
+//   const [friends, setFriends] = useState(["Alex", "John"]);
+
+//   const addOneFriend = () => setFriends([...friends, "Ismail"])
+//   const removeFriend = () => setFriends([friends.filter((f) => f !== "John")])
+
+//   const updateOneFriend = () => {
+//     setFriends(friends.map((f) => f === "Alex" ? "Alex Smith" : f));
+//   }
+
+//   return (
+//     <section>
+//       <h1>{count}</h1>
+//       <button onClick={increment}>+</button>
+//       <button onClick={decrement}>-</button>
+
+//       {friends.map((f) => (
+//         <ul key={Math.random()}>
+//           <li >{f}</li>
+//         </ul>
+
+//       ))}
+
+//       <button onClick={addOneFriend}>New Friend</button>
+//       <button onClick={removeFriend}>Remove one Friend</button>
+//       <button onClick={updateOneFriend}>Update one Friend</button>
+//     </section>
+//   )
+// }
+
+// updating object
+// const App = () => {
+//   const [movie, setMovie] = useState({
+//     title: "Equalizer 3",
+//     ratings: 7,
+//   })
+
+//   // this is how we update the object using event handler
+//   const handleClick = () => setMovie({ ...movie, ratings: 5 })
+//   // const copyMovie = {
+//   //   ...movie,
+//   //   ratings: 5
+//   // }
+
+//   // setMovie(copyMovie)
+
+//   return <section>
+//     <h1>Title: {movie.title}</h1>
+//     <p>Ratings: {movie.ratings}</p>
+//     <button onClick={handleClick}>Change Rating</button>
+//   </section>
+// }
+
+// updating array of object
+// const App = () => {
+//   const [movies, setMovies] = useState([
+//     { id: 1, title: "Spider Man", ratings: 3 },
+//     { id: 2, title: "Superman", ratings: 6 },
+//   ])
+
+//   const handleClick = () => {
+
+//     // this is how we change the object in the state
+//     setMovies(
+//       movies.map((m) => (m.id === 1 ? { ...movies, title: "John Wick 5" } : m))
+//     );
+//   }
+
+//   return (<section>
+//     {/* this is how we itarate and render the state */}
+//     {movies.map(m => (
+//       <li key={Math.random()}>{m.title}</li>
+//     ))}
+
+//     <button onClick={handleClick}>Change Name</button>
+//   </section>)
+// }
+
+import React from 'react'
+
+// sharing the state to another component
+import ComponetOne from "./components/ComponetOne";
+import ComponentTwo from "./components/ComponentTwo";
+
 const App = () => {
   const [count, setCount] = useState(0);
 
-  const increment = () => setCount(count + 1);
-  const decrement = () => setCount(count - 1);
-
-  const [friends, setFriends] = useState(["Alex", "John"]);
-
-  const addOneFriend = () => setFriends([...friends, "Ismail"])
-  const removeFriend = () => setFriends([friends.filter((f) => f !== "John")])
-
-  const updateOneFriend = () => {
-    setFriends(friends.map((f) => f === "Alex" ? "Alex Smith" : f));
-  }
-
   return (
     <section>
-      <h1>{count}</h1>
-      <button onClick={increment}>+</button>
-      <button onClick={decrement}>-</button>
-
-      {friends.map((f) => (
-        <ul key={Math.random()}>
-          <li >{f}</li>
-        </ul>
-
-      ))}
-
-      <button onClick={addOneFriend}>New Friend</button>
-      <button onClick={removeFriend}>Remove one Friend</button>
-      <button onClick={updateOneFriend}>Update one Friend</button>
+      <ComponetOne count={count} onClickHandler={() => setCount(count + 1)} />
+      <ComponentTwo count={count} onClickHandler={() => setCount(count + 1)} />
     </section>
   )
 }
 
 export default App;
+
