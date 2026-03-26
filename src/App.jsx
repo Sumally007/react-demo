@@ -1,3 +1,4 @@
+import Card from "./components/Card";
 import Greet from "./components/Greet";
 import Person from "./components/Person";
 import Product from "./components/Product";
@@ -24,6 +25,18 @@ const App = () => {
       /> */}
       <Person name="HuXn" age={22} />
       <Product name="Iphone" price={30000} />
+      <Card>
+        <h1>Card 1</h1>
+        <p>this is the first Card</p>
+      </Card>
+      <Card>
+        <h1>Card 2</h1>
+        <p>this is the second Card</p>
+      </Card>
+      <Card>
+        <h1>Card 3</h1>
+        <p>this is the third Card</p>
+      </Card>
     </div>
 
   )
