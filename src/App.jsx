@@ -110,15 +110,13 @@
 //   )
 // }
 
-import React from 'react'
+import React from 'react';
+import "./index.css";
 
 const App = () => {
-  const styles = {
-    color: "white", backgroundColor: "teal", padding: "2rem"
-  };
   return (
     <section>
-      <h1 style={styles}>Inline style</h1>
+      <h1>Separate File For styling</h1>
     </section >
   )
 }
