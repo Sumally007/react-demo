@@ -139,7 +139,7 @@
 // }
 
 // import React from 'react'
-import { useState } from "react";
+// import { useState } from "react";
 
 // const Button = () => {
 //   const handleClick = () => console.log(Math.round(Math.random() * 10))
@@ -254,22 +254,154 @@ import { useState } from "react";
 //   </section>)
 // }
 
-import React from 'react'
+// import React from 'react'
 
-// sharing the state to another component
-import ComponetOne from "./components/ComponetOne";
-import ComponentTwo from "./components/ComponentTwo";
+// // sharing the state to another component
+// import ComponetOne from "./components/ComponetOne";
+// import ComponentTwo from "./components/ComponentTwo";
+
+// const App = () => {
+//   const [count, setCount] = useState(0);
+
+//   return (
+//     <section>
+//       <ComponetOne count={count} onClickHandler={() => setCount(count + 1)} />
+//       <ComponentTwo count={count} onClickHandler={() => setCount(count + 1)} />
+//     </section>
+//   )
+// }
+
+// passing arrow function or normal function as our initial value
+// import React from 'react'
+// import ExampleOne from "./components/ExampleOne";
+// import React, { useState } from 'react'
+
+// const ExampleOne = () => {
+//     const [count, setCount] = useState(() => {
+//       // here is how we initialize our value in callback function
+//         const initialCount = 10;
+//         return initialCount;
+//     });
+
+//     const increment = () => {
+//         setCount((prevCount) => prevCount + 1)
+//     }
+//     return (
+//         <div>
+//             <h1>Count: {count}</h1>
+//             <button onClick={increment}>Click Here</button>
+//         </div>
+//     )
+// }
+
+// const App = () => {
+//   return (
+//     <div>
+//       <ExampleOne />
+//     </div>
+//   )
+// }
+
+
+// export default App;
+
+// import React from 'react'
+// import ExampleTwo from './components/ExampleTwo'
+// // initialize a random number
+// const ExampleTwo = () => {
+//     const [randomNumber, setRandomNumber] = useState(() =>
+//         Math.floor(Math.random() * 100)
+//         // const random = Math.floor(Math.random() * 100)
+//         // return random;
+//     )
+
+//     const generateRandomNumber = () => {
+//         const random = Math.floor(Math.random() * 100)
+//         return setRandomNumber(random);
+//     }
+//     return (
+//         <div>
+//             <h1>randomNumber: {randomNumber}</h1>
+//             <button onClick={generateRandomNumber}>Generate New Number</button>
+//         </div>
+//     )
+// }
+
+// const App = () => {
+//   return (
+//     <div>
+//       <ExampleTwo />
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import ExampleThree from './components/ExampleThree'
+
+// UPDATING IN LOCALSTORAGE
+// import React, { useState, useEffect } from 'react'
+// // HOW IT WORKS
+// // On Load: Your useState initializer checks localStorage to see if a name exists.
+// // User Types: handleChange updates the name state.
+// // The Sync: Because name changed, useEffect triggers and saves that new name back to localStorage.
+
+// const ExampleThree = () => {
+//     // Providing the state
+//     const [name, setName] = useState(() => {
+//         // setting a name to a local storage
+//         const savedName = localStorage.getItem('name');
+//         return savedName ? JSON.parse(savedName) : '';
+//     })
+
+//     // useEffect(): tells React: "After you finish rendering the component and showing it to the user, run this extra function
+//     //[name]: The effect only runs when the value of name changes.
+//     useEffect(() => {
+//         localStorage.setItem("name", JSON.stringify(name))
+//     }, [name])
+
+//     // capture what a user types into an input field and update the application's "state" in real-time
+//     const handleChange = (event) => {
+//         setName(event.target.value)
+//     }
+
+//     const handleClear = () => {
+//         setName("");
+//     }
+
+//     return (
+//         <div>
+//             <h1>Your Name: {name}</h1>
+//             <input type="text" value={name} onChange={handleChange} placeholder='Enter your name' />
+//             <button onClick={handleClear}>Clear Name</button>
+//         </div>
+//     )
+// }
+
+// export default ExampleThree
+
+// const App = () => {
+//   return (
+//     <div>
+//       <ExampleThree />
+//     </div>
+//   )
+// }
+
+// export default App
+
+import React from 'react'
+import Counter from './components/Counter'
+import TodoList from './components/TodoList'
 
 const App = () => {
-  const [count, setCount] = useState(0);
-
   return (
-    <section>
-      <ComponetOne count={count} onClickHandler={() => setCount(count + 1)} />
-      <ComponentTwo count={count} onClickHandler={() => setCount(count + 1)} />
-    </section>
+    <div>
+      <Counter />
+      <TodoList />
+    </div>
   )
 }
 
-export default App;
-
+export default App
