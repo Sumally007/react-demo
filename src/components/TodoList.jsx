@@ -17,7 +17,12 @@ const TodoList = () => {
     // this capture the input value and update it into the input state
     const handleChange = (e) => {
         setInputValue(e.target.value)
+        // console.log("typed")
+        // console.log(e)
+
     }
+
+
 
     return <div>
         <h1>Todo List</h1>
