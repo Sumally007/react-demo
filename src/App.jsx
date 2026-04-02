@@ -246,11 +246,11 @@
 
 //   return (<section>
 //     {/* this is how we itarate and render the state */}
-//     {movies.map(m => (
-//       <li key={Math.random()}>{m.title}</li>
-//     ))}
+// {movies.map(m => (
+//   <li key={Math.random()}>{m.title}</li>
+// ))}
 
-//     <button onClick={handleClick}>Change Name</button>
+// <button onClick={handleClick}>Change Name</button>
 //   </section>)
 // }
 
@@ -395,6 +395,7 @@ import React from 'react'
 import Counter from './components/Counter'
 import TodoList from './components/TodoList'
 import Profile from './components/Profile'
+import ShoppingList from './components/ShoppingList'
 
 const App = () => {
   return (
@@ -402,6 +403,7 @@ const App = () => {
       <Counter />
       <TodoList />
       <Profile />
+      <ShoppingList />
     </div>
   )
 }
