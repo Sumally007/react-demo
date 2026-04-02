@@ -396,14 +396,18 @@ import Counter from './components/Counter'
 import TodoList from './components/TodoList'
 import Profile from './components/Profile'
 import ShoppingList from './components/ShoppingList'
+import CopyInput from './CopyInput'
+import Switcher from './components/Switcher'
 
 const App = () => {
   return (
     <div>
-      <Counter />
+      {/* <Counter />
       <TodoList />
       <Profile />
-      <ShoppingList />
+      <CopyInput />
+      <ShoppingList /> */}
+      <Switcher />
     </div>
   )
 }
