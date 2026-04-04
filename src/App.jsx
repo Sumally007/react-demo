@@ -398,6 +398,8 @@ import Profile from './components/Profile'
 import ShoppingList from './components/ShoppingList'
 import CopyInput from './CopyInput'
 import Switcher from './components/Switcher'
+import UseEffect from './components/UseEffect'
+import DataFetching from './components/DataFetching'
 
 const App = () => {
   return (
@@ -406,8 +408,10 @@ const App = () => {
       <TodoList />
       <Profile />
       <CopyInput />
-      <ShoppingList /> */}
       <Switcher />
+      <UseEffect />
+      <ShoppingList /> */}
+      <DataFetching />
     </div>
   )
 }
