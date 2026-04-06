@@ -403,8 +403,10 @@ import DataFetching from './components/DataFetching'
 import BasicEffect from './components/BasicEffect'
 import CounterEffect from './components/CounterEffect'
 import FetchDataEffect from './components/FetchDataEffect'
+import ComponentA from './components/ComponentA'
 
 const App = () => {
+  const name = "ismail";
   return (
     <div>
       {/* <Counter />
@@ -414,10 +416,11 @@ const App = () => {
       <Switcher />
       <UseEffect />
       <DataFetching />
-      <ShoppingList /> */}
       <BasicEffect />
       <CounterEffect />
       <FetchDataEffect />
+      <ShoppingList /> */}
+      <ComponentA name={name} />
     </div>
   )
 }
