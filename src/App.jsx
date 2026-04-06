@@ -400,6 +400,9 @@ import CopyInput from './CopyInput'
 import Switcher from './components/Switcher'
 import UseEffect from './components/UseEffect'
 import DataFetching from './components/DataFetching'
+import BasicEffect from './components/BasicEffect'
+import CounterEffect from './components/CounterEffect'
+import FetchDataEffect from './components/FetchDataEffect'
 
 const App = () => {
   return (
@@ -410,8 +413,11 @@ const App = () => {
       <CopyInput />
       <Switcher />
       <UseEffect />
-      <ShoppingList /> */}
       <DataFetching />
+      <ShoppingList /> */}
+      <BasicEffect />
+      <CounterEffect />
+      <FetchDataEffect />
     </div>
   )
 }
