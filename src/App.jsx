@@ -391,7 +391,7 @@
 
 // export default App
 
-import React from 'react'
+import React, { createContext } from 'react'
 import Counter from './components/Counter'
 import TodoList from './components/TodoList'
 import Profile from './components/Profile'
@@ -404,9 +404,15 @@ import BasicEffect from './components/BasicEffect'
 import CounterEffect from './components/CounterEffect'
 import FetchDataEffect from './components/FetchDataEffect'
 import ComponentA from './components/ComponentA'
+import UserProfile from './components/UserProfile'
+import { UserProvider } from './UserContext'
+import UpdateUser from './components/UpdateUser'
+export const Data = createContext();
+export const Data1 = createContext();
 
 const App = () => {
-  const name = "ismail";
+  const name = "Imran";
+  const age = 13;
   return (
     <div>
       {/* <Counter />
@@ -419,8 +425,21 @@ const App = () => {
       <BasicEffect />
       <CounterEffect />
       <FetchDataEffect />
-      <ShoppingList /> */}
-      <ComponentA name={name} />
+      <ShoppingList /> 
+
+      <Data.Provider value={name}>
+        <Data1.Provider value={age}>
+
+          <ComponentA />
+        </Data1.Provider>
+
+      </Data.Provider>
+      */}
+
+      <UserProvider>
+        <UserProfile />
+        <UpdateUser />
+      </UserProvider>
     </div>
   )
 }
