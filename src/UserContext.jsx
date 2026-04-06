@@ -17,6 +17,8 @@ const UserProvider = ({ children }) => {
     return <UserContext.Provider value={{ user, updateUser }} >
         {children}
     </UserContext.Provider>
+
+    console.log(`${children}`)
 }
 
 export { UserContext, UserProvider };

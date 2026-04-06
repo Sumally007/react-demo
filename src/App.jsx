@@ -407,6 +407,7 @@ import ComponentA from './components/ComponentA'
 import UserProfile from './components/UserProfile'
 import { UserProvider } from './UserContext'
 import UpdateUser from './components/UpdateUser'
+import UseReducer from './components/UseReducer'
 export const Data = createContext();
 export const Data1 = createContext();
 
@@ -434,12 +435,13 @@ const App = () => {
         </Data1.Provider>
 
       </Data.Provider>
-      */}
 
       <UserProvider>
         <UserProfile />
         <UpdateUser />
       </UserProvider>
+      */}
+      <UseReducer />
     </div>
   )
 }

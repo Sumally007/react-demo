@@ -6,7 +6,7 @@ import { UserContext } from "../UserContext";
 
 const UserProfile = () => {
 
-    // and this is how we can access the data from our context
+    // and this is how we can access the data from our context 
     const { user } = useContext(UserContext)
 
     return (
