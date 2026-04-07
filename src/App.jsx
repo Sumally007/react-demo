@@ -409,6 +409,9 @@ import { UserProvider } from './UserContext'
 import UpdateUser from './components/UpdateUser'
 import UseReducer from './components/UseReducer'
 import CounterR from './components/CounterR'
+import UseRef from './components/UseRef'
+import FocusInput from './components/FocusInput'
+import Timer from './components/Timer'
 export const Data = createContext();
 export const Data1 = createContext();
 
@@ -442,8 +445,11 @@ const App = () => {
         <UpdateUser />
       </UserProvider>
       <UseReducer />
-      */}
       <CounterR />
+      <UseRef />
+      <FocusInput />
+      */}
+      <Timer />
     </div>
   )
 }
