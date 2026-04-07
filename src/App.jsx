@@ -412,6 +412,7 @@ import CounterR from './components/CounterR'
 import UseRef from './components/UseRef'
 import FocusInput from './components/FocusInput'
 import Timer from './components/Timer'
+import CustomHook from './components/CustomHook'
 export const Data = createContext();
 export const Data1 = createContext();
 
@@ -448,8 +449,9 @@ const App = () => {
       <CounterR />
       <UseRef />
       <FocusInput />
-      */}
       <Timer />
+      */}
+      <CustomHook />
     </div>
   )
 }
