@@ -408,6 +408,7 @@ import UserProfile from './components/UserProfile'
 import { UserProvider } from './UserContext'
 import UpdateUser from './components/UpdateUser'
 import UseReducer from './components/UseReducer'
+import CounterR from './components/CounterR'
 export const Data = createContext();
 export const Data1 = createContext();
 
@@ -440,8 +441,9 @@ const App = () => {
         <UserProfile />
         <UpdateUser />
       </UserProvider>
-      */}
       <UseReducer />
+      */}
+      <CounterR />
     </div>
   )
 }
