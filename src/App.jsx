@@ -413,6 +413,7 @@ import UseRef from './components/UseRef'
 import FocusInput from './components/FocusInput'
 import Timer from './components/Timer'
 import CustomHook from './components/CustomHook'
+import UniqueID from './components/UniqueID'
 export const Data = createContext();
 export const Data1 = createContext();
 
@@ -450,8 +451,11 @@ const App = () => {
       <UseRef />
       <FocusInput />
       <Timer />
-      */}
       <CustomHook />
+      */}
+      <UniqueID />
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Totam eaque accusamus laboriosam harum, sapiente itaque, dolor sunt fugiat, impedit id neque deleniti nesciunt maxime. Alias dolorum aliquid voluptatum quia molestias.</p>
+      <UniqueID />
     </div>
   )
 }
